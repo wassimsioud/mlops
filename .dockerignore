@@ -1,0 +1,10 @@
+mlruns/
+mlflow.db
+__pycache__/
+venv/
+.venv/
+.git/
+*.csv
+*.ipynb
+*.png
+model.pkl
